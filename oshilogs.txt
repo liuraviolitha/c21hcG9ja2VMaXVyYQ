@@ -12,65 +12,49 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Liura =====
-[1]Liura       |14:42:54 | 30-11-2026| login OK @liuraviolitha | score=3690 rank=2117
-[1]Liura       |14:42:54 | 30-11-2026| serverTime=2026-11-30T14:42:53.000Z local=2026-11-30T14:42:54.155Z
+[1]Liura       |22:03:47 | 01-12-2026| login OK @liuraviolitha | score=3820 rank=2054
+[1]Liura       |22:03:47 | 01-12-2026| serverTime=2026-12-01T22:03:46.000Z local=2026-12-01T22:03:47.325Z
 --> [1]Liura menjalankan: Claim Daily
-[1]Liura       |14:42:57 | 30-11-2026| daily: OK +10 poin score=3700
---> [1]Liura menjalankan: Auto All Tasks (16 pending)
-[1]Liura       |14:42:59 | 30-11-2026| [1/16] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127412709473215378
-[1]Liura       |14:42:59 | 30-11-2026| delay 10s...
-[1]Liura       |14:43:15 | 30-11-2026| [2/16] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127412686017011355
-[1]Liura       |14:43:15 | 30-11-2026| delay 10s...
-[1]Liura       |14:43:27 | 30-11-2026| [3/16] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127412563198510115
-[1]Liura       |14:43:27 | 30-11-2026| delay 10s...
-[1]Liura       |14:43:40 | 30-11-2026| [4/16] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127412972526610851
-[1]Liura       |14:43:40 | 30-11-2026| delay 10s...
-[1]Liura       |14:43:58 | 30-11-2026| [5/16] 4a2c2fc4 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/liuraviolitha/status/2127412803384071766
-[1]Liura       |14:43:58 | 30-11-2026| delay 10s...
-[1]Liura       |14:44:14 | 30-11-2026| [6/16] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127412955679742370
-[1]Liura       |14:44:14 | 30-11-2026| delay 10s...
-[1]Liura       |14:44:30 | 30-11-2026| [7/16] 435444af (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/liuraviolitha/status/2127412919985257900
-[1]Liura       |14:44:30 | 30-11-2026| delay 10s...
-[1]Liura       |14:44:47 | 30-11-2026| [8/16] b894c6c0 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/liuraviolitha/status/2127413020554158804
-[1]Liura       |14:44:47 | 30-11-2026| delay 10s...
-[1]Liura       |14:44:59 | 30-11-2026| [9/16] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127412955948140262
-[1]Liura       |14:44:59 | 30-11-2026| delay 10s...
-[1]Liura       |14:45:12 | 30-11-2026| [10/16] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127413149108839366
-[1]Liura       |14:45:12 | 30-11-2026| delay 10s...
-[1]Liura       |14:45:25 | 30-11-2026| [11/16] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127413334228853237
-[1]Liura       |14:45:25 | 30-11-2026| delay 10s...
-[1]Liura       |14:45:37 | 30-11-2026| [12/16] fefd4300 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/liuraviolitha/status/2127413356021908183
-[1]Liura       |14:45:37 | 30-11-2026| delay 10s...
-[1]Liura       |14:45:50 | 30-11-2026| [13/16] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127413202570680972
-[1]Liura       |14:45:50 | 30-11-2026| delay 10s...
-[1]Liura       |14:46:03 | 30-11-2026| [14/16] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127413485118892343
-[1]Liura       |14:46:03 | 30-11-2026| delay 10s...
-[1]Liura       |14:46:17 | 30-11-2026| [15/16] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127413530584490137
-[1]Liura       |14:46:17 | 30-11-2026| delay 10s...
-[1]Liura       |14:46:30 | 30-11-2026| [16/16] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/liuraviolitha/status/2127413700527136440
-[1]Liura       |14:46:30 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Liura       |14:46:32 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/liuraviolitha/status/2127413680738593520
+[1]Liura       |22:03:49 | 01-12-2026| daily: OK +10 poin score=3830
+--> [1]Liura menjalankan: Auto All Tasks (8 pending)
+[1]Liura       |22:03:50 | 01-12-2026| [1/8] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127886074514397140
+[1]Liura       |22:03:50 | 01-12-2026| delay 10s...
+[1]Liura       |22:04:01 | 01-12-2026| [2/8] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127886079706653408
+[1]Liura       |22:04:01 | 01-12-2026| delay 10s...
+[1]Liura       |22:04:13 | 01-12-2026| [3/8] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127885933977960447
+[1]Liura       |22:04:13 | 01-12-2026| delay 10s...
+[1]Liura       |22:04:24 | 01-12-2026| [4/8] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127886041307844564
+[1]Liura       |22:04:24 | 01-12-2026| delay 10s...
+[1]Liura       |22:04:36 | 01-12-2026| [5/8] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127886260557027962
+[1]Liura       |22:04:36 | 01-12-2026| delay 10s...
+[1]Liura       |22:04:47 | 01-12-2026| [6/8] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127886249539966645
+[1]Liura       |22:04:47 | 01-12-2026| delay 10s...
+[1]Liura       |22:04:58 | 01-12-2026| [7/8] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127886339790970797
+[1]Liura       |22:04:58 | 01-12-2026| delay 10s...
+[1]Liura       |22:05:10 | 01-12-2026| [8/8] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/liuraviolitha/status/2127886353478062577
+[1]Liura       |22:05:10 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Liura       |22:05:11 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/liuraviolitha/status/2127886384126399990
 --> [1]Liura menjalankan: Watch Anime
-[1]Liura       |14:46:33 | 30-11-2026| watch: semua video sudah completed
+[1]Liura       |22:05:11 | 01-12-2026| watch: semua video sudah completed
 --> [1]Liura menjalankan: Read Article
-[1]Liura       |14:46:35 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Liura       |14:46:37 | 30-11-2026| mint eligibility: {"userId":"1918403175729774594","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@liuraviolitha","status":"submitted","revision":"f0a8e522-c724-4007-a1ce-70fcb4e2
-[1]Liura       |14:46:37 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Liura       |22:05:11 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Liura       |22:05:12 | 01-12-2026| mint eligibility: {"userId":"1918403175729774594","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@liuraviolitha","status":"submitted","revision":"f0a8e522-c724-4007-a1ce-70fcb4e2
+[1]Liura       |22:05:12 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Liura menjalankan: Quiz Anime
 --> [1]Liura menjalankan: Music Missions (realtime, bisa lama!)
-[1]Liura       |14:46:42 | 30-11-2026| music: kedua misi sudah tercapai, stop
-[1]Liura       |14:46:43 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Liura       |14:46:43 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Liura       |14:46:43 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Liura       |22:05:13 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Liura       |22:05:14 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Liura       |22:05:14 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Liura       |22:05:14 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Liura menjalankan: Claim Missions
-[1]Liura       |14:46:43 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Liura       |14:46:43 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Liura       |14:46:43 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Liura       |22:05:14 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Liura       |22:05:14 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Liura       |22:05:14 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Liura menjalankan: Check Eligibility
 
 --- eligibility [1]Liura ---
-  @liuraviolitha | score=3690 rank=2117
-  tasks    [####----------------] 4/20
+  @liuraviolitha | score=3820 rank=2054
+  tasks    [#############-------] 14/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -81,17 +65,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Liura menjalankan: Read Manga
-[1]Liura       |14:46:47 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Liura       |22:05:16 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Liura menjalankan: Get Gift
-[1]Liura       |14:46:53 | 30-11-2026| gift: 3/12 belum diterima
-[1]Liura       |14:46:54 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Liura       |14:46:57 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Liura       |14:47:00 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Liura       |22:05:18 | 01-12-2026| gift: 3/12 belum diterima
+[1]Liura       |22:05:18 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Liura       |22:05:21 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Liura       |22:05:23 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Liura menjalankan: Setup Profile
-[1]Liura       |14:47:03 | 30-11-2026| profile: bio="https://x.com/liuraviolitha" fav=yuki rewardAt=1791712768
-[1]Liura       |14:47:03 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Liura       |22:05:26 | 01-12-2026| profile: bio="https://x.com/liuraviolitha" fav=yuki rewardAt=1791712768
+[1]Liura       |22:05:26 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Liura menjalankan: Bind Wallet
-[1]Liura       |14:47:04 | 30-11-2026| wallet: sudah terikat H5kba8HCUV... (solana)
+[1]Liura       |22:05:26 | 01-12-2026| wallet: sudah terikat H5kba8HCUV... (solana)
 
 == RINGKASAN ==
-- Liura: daily=claimed | tasks OK 13/17 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Liura: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
